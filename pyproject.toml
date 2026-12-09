@@ -1,0 +1,11 @@
+[project]
+name = "intelligent-digital-forensics-backend"
+version = "0.1.0"
+description = "Backend API for the Intelligent Digital Forensics System"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
